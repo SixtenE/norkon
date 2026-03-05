@@ -18,4 +18,4 @@ A practice project for me: taking a design and implementing it in code.
 
 ## Credits
 
-Design from [Dribbble](https://dribbble.com/). [Image source](https://cdn.dribbble.com/userupload/44302343/file/a2823903e67b6b90ca93e26d2c7ae015.png?resize=2400x1800&vertical=center).
+Design from [Musemind](https://dribbble.com/musemindagency). [Image source](https://cdn.dribbble.com/userupload/44302343/file/a2823903e67b6b90ca93e26d2c7ae015.png?resize=2400x1800&vertical=center).
