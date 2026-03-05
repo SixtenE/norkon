@@ -1,36 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Norkon
 
-## Getting Started
+> Where Bold Works — A 28,000 sq.m. office building at Brooklyn Navy Yard designed for companies that don't blend in.
 
-First, run the development server:
+<p align="center">
+  <img src="https://cdn.dribbble.com/userupload/44302343/file/a2823903e67b6b90ca93e26d2c7ae015.png?resize=2400x1800&vertical=center" alt="Norkon" width="800" />
+</p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Marketing site for Norkon — flexible workspace in Brooklyn Navy Yard, NYC's creative and industrial hub.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A practice project for me: taking a design and implementing it in code.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**Built with** Next.js, React, Tailwind, and shadcn/ui.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Demo
 
-## Learn More
+[View live → norkon.sixten.app](https://norkon.sixten.app)
 
-To learn more about Next.js, take a look at the following resources:
+## Credits
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Design from [Dribbble](https://dribbble.com/). [Image source](https://cdn.dribbble.com/userupload/44302343/file/a2823903e67b6b90ca93e26d2c7ae015.png?resize=2400x1800&vertical=center).
